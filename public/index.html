@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem('color-scheme');
+      if (saved === 'light' || saved === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch (_) {}
+  </script>
+  <title>From if/else to Zero Silent Errors — Raunak Kumar’s 2026 Archive</title>
+  <meta name="description" content="A verifiable personal developer archive of Raunak Kumar (@codebyraunak) in 2026: 179 GitHub contributions, 11 public builds, evidence-grounded Q&A, and Solana Devnet proof-of-archive sealing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
+  <div id="sr-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-link">
+        <span class="brand-mark" aria-hidden="true">26</span>
+        <span class="brand-text">
+          <span class="brand-name">Raunak Kumar</span>
+          <span class="brand-sub">@codebyraunak · Verified Archive</span>
+        </span>
+      </a>
+
+      <nav aria-label="Archive sections" class="primary-nav">
+        <ul role="list">
+          <li><a href="#evolution">Evolution</a></li>
+          <li><a href="#activity">Activity</a></li>
+          <li><a href="#vault">Vault</a></li>
+          <li><a href="#ask">Ask</a></li>
+          <li><a href="#proof">Proof</a></li>
+          <li><a href="#capsule">2027</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" title="Toggle color scheme">
+          <span class="theme-option theme-to-dark">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <span class="visually-hidden">Switch to dark theme</span>
+          </span>
+          <span class="theme-option theme-to-light">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+            <span class="visually-hidden">Switch to light theme</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero section-band">
+      <div class="container">
+        <p class="eyebrow mono">JAN 03 — DEC 31, 2026 · NIE MYSORE · GOOGLE STUDENT AMBASSADOR 2026</p>
+        <h1 id="main-heading" tabindex="-1" class="hero-title">
+          From <code>if/else</code> to Zero Silent Errors.
+        </h1>
+        <p class="hero-lead">
+          A verifiable personal archive of my 2026 in public code: 179 GitHub contributions, 11 documented builds, 3 honest zero-commit exam months, and a 280× jump from a 35-line Python chatbot to calibrated AI verification and privacy-preserving clinical ETL.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#evolution" class="btn btn-primary" id="cta-evolution">Inspect the 280× Diff</a>
+          <a href="#ask" class="btn btn-secondary" id="cta-ask">Ask the Archive</a>
+          <button type="button" id="github-refresh-btn" class="btn btn-ghost">Verify Live GitHub</button>
+        </div>
+        <p id="github-sync-status" class="sync-note mono" aria-live="polite">
+          Snapshot verified against GitHub GraphQL &amp; REST API on 2026-12-31. Every metric below derives directly from committed data.
+        </p>
+
+        <dl class="ledger-strip" aria-label="Headline 2026 metrics" id="headline-metrics">
+          <div class="ledger-cell">
+            <dt>Contributions</dt>
+            <dd class="mono" data-metric="totalContributions">179</dd>
+            <span class="ledger-meta">152 commits · 25 repos · 2 PRs</span>
+          </div>
+          <div class="ledger-cell">
+            <dt>Active Coding Days</dt>
+            <dd class="mono" data-metric="activeDays">39</dd>
+            <span class="ledger-meta">Peak: 36 on Oct 12 · Max streak: 4d</span>
+          </div>
+          <div class="ledger-cell">
+            <dt>Codebase Depth</dt>
+            <dd class="mono" data-metric="codebaseGrowthFactor">280×</dd>
+            <span class="ledger-meta">1.1 KB (Jan 3) → 319.3 KB (Dec 28)</span>
+          </div>
+          <div class="ledger-cell">
+            <dt>Quiet Exam Months</dt>
+            <dd class="mono">3</dd>
+            <span class="ledger-meta">Feb, Mar, Jul (0 commits kept visible)</span>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- SECTION 1: THEN VS NOW EVOLUTION -->
+    <section id="evolution" class="section-band">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker mono">01 · THE 359-DAY ARC</p>
+          <h2>Same Instinct. Different Rigor.</h2>
+          <p class="section-intro">
+            On January 3, my first 2026 commit ended with a hardcoded fallback string admitting it was still in the learning phase. 359 days later, that same refusal to bluff became a 5-layer conformal abstention engine.
+          </p>
+        </div>
+
+        <div class="diff-grid" id="then-vs-now-grid">
+          <article class="specimen-card">
+            <header class="specimen-head">
+              <div>
+                <span class="specimen-tag mono">DAY 003 · JAN 03, 2026</span>
+                <h3>python-chatbot / <code>chat bot.py</code></h3>
+              </div>
+              <span class="mono specimen-size">1,139 B</span>
+            </header>
+            <pre class="code-specimen"><code><span class="code-dim">responses = {</span>
+<span class="code-dim">    "hello": "Hii, welcome. how can i help you?",</span>
+<span class="code-dim">    "motivate me": "if u r going through hell keep going",</span>
+<span class="code-dim">}</span>
+
+def getResponseofBot(userQuestion):
+    userQuestion = userQuestion.lower()
+    for eachKey in responses:
+        if eachKey in userQuestion:
+            return responses[eachKey]
+<mark class="code-highlight">    return "I am not able to tell right now because i'm still in learning phase"</mark></code></pre>
+            <footer class="specimen-foot">
+              <span>Single file, CLI loop, honest string fallback.</span>
+              <a href="https://github.com/codebyraunak/python-chatbot" target="_blank" rel="noopener">View repo ↗</a>
+            </footer>
+          </article>
+
+          <article class="specimen-card specimen-card-now">
+            <header class="specimen-head">
+              <div>
+                <span class="specimen-tag mono">DAY 362 · DEC 28, 2026</span>
+                <h3>satyapatra / <code>satyapatra/schemas.py</code></h3>
+              </div>
+              <span class="mono specimen-size">319,316 B</span>
+            </header>
+            <pre class="code-specimen"><code>class Decision(str, Enum):
+    """Three-state routing for Zero-Silent-Error pipelines."""
+    AUTO_ACCEPT = "AUTO_ACCEPT"
+<mark class="code-highlight">    ABSTAIN_UNANSWERABLE = "ABSTAIN_UNANSWERABLE"</mark>
+    ESCALATE_REVIEW = "ESCALATE_REVIEW"
+
+class VisualEvidenceStatus(str, Enum):
+    """Distinguishes direct visual proof from arithmetic inference."""
+    DIRECT_VISIBLE = "DIRECT_VISIBLE"
+    PARTIAL_VISIBLE = "PARTIAL_VISIBLE"
+    UNREADABLE = "UNREADABLE"
+    ARITHMETIC_ONLY_UNVERIFIED = "ARITHMETIC_ONLY_UNVERIFIED"</code></pre>
+            <footer class="specimen-foot">
+              <span>Multi-signal verification, GST Mod-36 invariants, conformal calibration.</span>
+              <a href="https://github.com/codebyraunak/satyapatra" target="_blank" rel="noopener">View repo ↗</a>
+            </footer>
+          </article>
+        </div>
+
+        <!-- 4-ERA SCRUBBER TABS -->
+        <div class="era-explorer">
+          <div class="tablist-bar" focusgroup="tablist nomemory" role="tablist" aria-label="Four eras of 2026" id="era-tablist">
+            <button type="button" role="tab" id="era-tab-foundations" aria-selected="true" focusgroupstart data-era="foundations">I · Foundations (Jan–Apr)</button>
+            <button type="button" role="tab" id="era-tab-first-ships" aria-selected="false" data-era="first-ships">II · First Ships (May–Jun)</button>
+            <button type="button" role="tab" id="era-tab-fullstack-ai" aria-selected="false" data-era="fullstack-ai">III · Full-Stack &amp; AI (Aug–Nov)</button>
+            <button type="button" role="tab" id="era-tab-zero-silent-errors" aria-selected="false" data-era="zero-silent-errors">IV · Zero Silent Errors (Dec)</button>
+          </div>
+          <div class="era-panels" id="era-panels">
+            <!-- Populated cleanly from archive-2026.json with hidden="until-found" -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: VERIFIED ACTIVITY & HONEST GAPS -->
+    <section id="activity" class="section-band">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="section-kicker mono">02 · VERIFIED ACTIVITY &amp; GAPS</p>
+            <h2>Bursts, Sprints, and Quiet Exam Months</h2>
+            <p class="section-intro">
+              A year in college isn’t a flat green streak. October hit 72 contributions (36 on Oct 12 alone); February, March, and July stayed at zero. Both belong in the record.
+            </p>
+          </div>
+          <div class="tablist-bar tablist-compact" focusgroup="tablist nomemory" role="tablist" aria-label="Activity representation" id="chart-view-tablist">
+            <button type="button" role="tab" id="tab-visual" aria-selected="true" focusgroupstart data-view="visual">Visual Charts</button>
+            <button type="button" role="tab" id="tab-table" aria-selected="false" data-view="table">Data Table</button>
+          </div>
+        </div>
+
+        <div class="activity-panels">
+          <div role="tabpanel" id="panel-visual" aria-labelledby="tab-visual" tabindex="0">
+            <div class="panel-inner">
+              <!-- 365-DAY HEATMAP -->
+              <figure class="chart-card">
+                <div class="chart-card-head">
+                  <h3>365-Day GitHub Contribution Calendar (2026)</h3>
+                  <span id="heatmap-readout" class="mono readout-pill">Hover or focus any day · Peak: 2026-10-12 (36)</span>
+                </div>
+                <div class="heatmap-scroll">
+                  <div id="heatmap-grid" class="heatmap-grid" role="group" aria-label="Daily 2026 contributions"></div>
+                </div>
+                <figcaption class="chart-caption">
+                  <span>Jan 1 → Dec 31, 2026 · 39 active days · 179 total contributions.</span>
+                  <span class="heatmap-legend" aria-hidden="true">
+                    Less
+                    <i class="hm-lvl-0"></i><i class="hm-lvl-1"></i><i class="hm-lvl-2"></i><i class="hm-lvl-3"></i><i class="hm-lvl-4"></i>
+                    More
+                  </span>
+                </figcaption>
+              </figure>
+
+              <!-- MONTHLY + LANGUAGES -->
+              <div class="charts-two-col">
+                <figure class="chart-card">
+                  <div class="chart-card-head">
+                    <h3>Monthly Contribution Rhythm</h3>
+                    <span class="mono muted-note">Peak: Oct (72)</span>
+                  </div>
+                  <div id="monthly-chart" class="monthly-chart"></div>
+                  <figcaption class="chart-caption" id="monthly-caption">
+                    Click any month bar to read what drove that month’s output.
+                  </figcaption>
+                </figure>
+
+                <figure class="chart-card">
+                  <div class="chart-card-head">
+                    <h3>Public Codebase by Language</h3>
+                    <span class="mono muted-note">Verified GitHub Bytes</span>
+                  </div>
+                  <div id="language-bars" class="language-bars"></div>
+                  <figcaption class="chart-caption">
+                    Measured across Raunak’s 2026 public repositories (excluding private work and forks).
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="panel-table" aria-labelledby="tab-table" hidden="until-found">
+            <div class="panel-inner">
+              <div class="table-wrap">
+                <table class="data-table" id="monthly-data-table">
+                  <caption>Monthly 2026 public GitHub contributions and milestone context</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Month</th>
+                      <th scope="col">Contributions</th>
+                      <th scope="col">Context</th>
+                    </tr>
+                  </thead>
+                  <tbody id="monthly-table-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: VERIFIED ARTIFACT VAULT -->
+    <section id="vault" class="section-band">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker mono">03 · ARTIFACT VAULT</p>
+          <h2>11 Public Builds, Labelled Honestly</h2>
+          <p class="section-intro">
+            Every entry links to a public repository and carries its real commit messages—including live competition pushes and the June commit where I bypassed <code>tsc</code> to ship before a hackathon clock ran out.
+          </p>
+        </div>
+
+        <div class="vault-controls">
+          <div class="tablist-bar" focusgroup="tablist nomemory" role="tablist" aria-label="Filter archive by category" id="vault-filter-tablist">
+            <button type="button" role="tab" id="flt-all" aria-selected="true" focusgroupstart data-category="all">All (11)</button>
+            <button type="button" role="tab" id="flt-ai" aria-selected="false" data-category="ai">AI &amp; Verification</button>
+            <button type="button" role="tab" id="flt-fullstack" aria-selected="false" data-category="fullstack">Full-Stack &amp; Web</button>
+            <button type="button" role="tab" id="flt-hackathon" aria-selected="false" data-category="hackathon">Hackathons</button>
+            <button type="button" role="tab" id="flt-coursework" aria-selected="false" data-category="coursework">Coursework &amp; Labs</button>
+          </div>
+
+          <div class="search-field">
+            <label for="vault-search" class="visually-hidden">Search artifacts by title, stack, commit, or lesson</label>
+            <input type="search" id="vault-search" placeholder="Filter by repo, stack, commit, or lesson…" autocomplete="off">
+          </div>
+        </div>
+
+        <p id="vault-count" class="mono muted-note" aria-live="polite">Showing 11 of 11 verified artifacts.</p>
+
+        <ol id="vault-grid" class="vault-grid" role="list"></ol>
+      </div>
+    </section>
+
+    <!-- SECTION 4: ASK SATYAARCHIVE (GOOGLE AI / GEMINI + ZERO SILENT HALLUCINATIONS) -->
+    <section id="ask" class="section-band">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker mono">04 · GROUNDED ARCHIVE Q&amp;A · GOOGLE AI</p>
+          <h2>Ask SatyaArchive — Zero Silent Hallucinations</h2>
+          <p class="section-intro">
+            Applying my December <code>SatyaPatra</code> verification gate directly to my 2026 archive. Queries retrieve verified records, synthesize answers with Google Gemini 2.5 Flash (or deterministic zero-key grounding), verify every citation ID server-side, and route to <code>AUTO_ACCEPT</code>, <code>ESCALATE_REVIEW</code>, or <code>ABSTAIN_UNANSWERABLE</code>.
+          </p>
+        </div>
+
+        <div class="ask-panel">
+          <div class="prompt-chips" aria-label="Example questions">
+            <button type="button" class="chip-btn" data-prompt="How did Raunak evolve from python-chatbot in January to SatyaPatra in December?">280× evolution arc</button>
+            <button type="button" class="chip-btn" data-prompt="What happened on October 12, 2026?">What happened Oct 12?</button>
+            <button type="button" class="chip-btn" data-prompt="What honest hackathon mistake is preserved in Challenge-3?">Honest hackathon receipt</button>
+            <button type="button" class="chip-btn" data-prompt="How does ReLoop bound Gemini?">How ReLoop bounds Gemini</button>
+            <button type="button" class="chip-btn chip-abstain" data-prompt="Did Raunak work at NASA or win a Nobel Prize in 2026?">Test abstention (unanswerable)</button>
+          </div>
+
+          <form id="ask-form" class="ask-form">
+            <label for="ask-input" class="ask-label">Query Raunak’s 2026 public record</label>
+            <div class="ask-row">
+              <input type="text" id="ask-input" name="question" required maxlength="400" placeholder="e.g. What did Raunak build in the December 72-hour sprint?">
+              <button type="submit" id="ask-submit" class="btn btn-primary">Verify &amp; Answer</button>
+            </div>
+          </form>
+
+          <details class="gemini-key-drawer">
+            <summary>Optional: Test live Gemini 2.5 Flash with your own session API key</summary>
+            <div class="key-drawer-inner">
+              <p class="muted-note">
+                Zero-key grounded verification works out of the box. To test live <code>gemini-2.5-flash</code> synthesis directly if no server key is configured, paste a temporary Google AI Studio key below (kept in memory for this tab only, never persisted).
+              </p>
+              <label for="session-gemini-key" class="key-label">Session Gemini API Key (optional)</label>
+              <input type="password" id="session-gemini-key" autocomplete="off" placeholder="AIza…">
+            </div>
+          </details>
+
+          <div id="ask-result" class="ask-result" aria-live="polite">
+            <div class="ask-empty">
+              Pick a prompt above or ask anything about Raunak’s 2026—including something that never happened to watch the <code>ABSTAIN_UNANSWERABLE</code> gate fire.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: CRYPTOGRAPHIC PROOF & SOLANA DEVNET SEAL -->
+    <section id="proof" class="section-band">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker mono">05 · TAMPER-EVIDENT ARCHIVE · SOLANA DEVNET</p>
+          <h2>Cryptographic Proof-of-2026 Seal</h2>
+          <p class="section-intro">
+            An archive of receipts should be verifiable. Your browser independently re-hashes the canonical 2026 manifest using Web Crypto SHA-256, compares it against the server, and anchors or verifies the digest on Solana Devnet via the SPL Memo Program.
+          </p>
+        </div>
+
+        <div class="proof-layout">
+          <article class="proof-card">
+            <h3>1. Live SHA-256 Integrity Check</h3>
+            <dl class="proof-kv">
+              <div>
+                <dt>Browser-Computed SHA-256</dt>
+                <dd id="browser-sha" class="mono hash-box">Computing…</dd>
+              </div>
+              <div>
+                <dt>Server Manifest SHA-256</dt>
+                <dd id="server-sha" class="mono hash-box">Loading…</dd>
+              </div>
+              <div>
+                <dt>Parity Verdict</dt>
+                <dd id="hash-parity-badge" class="mono">Checking…</dd>
+              </div>
+              <div>
+                <dt>Canonical SPL Memo Payload</dt>
+                <dd id="memo-payload-box" class="mono hash-box">—</dd>
+              </div>
+            </dl>
+            <div class="export-row">
+              <a href="/api/export/json" class="btn btn-secondary" download="raunak-2026-archive.json">Download Time Capsule (.json)</a>
+              <a href="/api/export/markdown" class="btn btn-ghost" download="raunak-2026-archive.md">Download Archival Report (.md)</a>
+            </div>
+          </article>
+
+          <article class="proof-card">
+            <h3>2. Solana Devnet Memo Attestation</h3>
+            <div id="solana-telemetry" class="telemetry-strip mono">Connecting to Solana Devnet…</div>
+
+            <div class="solana-actions">
+              <button type="button" id="solana-seal-btn" class="btn btn-primary">Seal Snapshot on Solana Devnet</button>
+              <button type="button" id="solana-refresh-btn" class="btn btn-ghost">Refresh Slot</button>
+            </div>
+
+            <div id="solana-seal-output" class="solana-output" aria-live="polite"></div>
+
+            <form id="solana-verify-form" class="verify-form">
+              <label for="solana-sig-input">Independently verify any Solana Devnet tx signature</label>
+              <div class="ask-row">
+                <input type="text" id="solana-sig-input" class="mono" placeholder="Paste base58 Devnet transaction signature…" autocomplete="off">
+                <button type="submit" id="solana-verify-btn" class="btn btn-secondary">Verify On-Chain</button>
+              </div>
+            </form>
+            <div id="solana-verify-output" class="solana-output" aria-live="polite"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: SEALED 2027 TIME CAPSULE -->
+    <section id="capsule" class="section-band">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker mono">06 · LETTER TO FUTURE SELF</p>
+          <h2>Sealed Until December 31, 2027</h2>
+          <p class="section-intro">
+            Four commitments derived directly from what the 2026 data exposed—and a note waiting for the end of my third year at NIE Mysore.
+          </p>
+        </div>
+
+        <div class="capsule-box">
+          <div class="countdown-bar">
+            <div>
+              <span class="mono muted-note">TIME REMAINING TO UNLOCK (IST)</span>
+              <p id="capsule-countdown" class="mono countdown-clock">365d 00h 00m 00s</p>
+            </div>
+            <button type="button" id="break-seal-btn" class="btn btn-secondary" aria-expanded="false" aria-controls="capsule-letter-body">
+              Break Seal Early
+            </button>
+          </div>
+
+          <div id="capsule-letter-body" class="capsule-letter" hidden>
+            <div id="capsule-letter-content"></div>
+          </div>
+
+          <div class="goals-grid" id="goals-2027-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-title">Raunak Kumar · 2026 Verified Archive</p>
+        <p class="muted-note">Snapshot captured 2026-12-31 from public GitHub records for <code>@codebyraunak</code>. Built for the DEV New Year Challenge.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/codebyraunak" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="/api/export/json" download="raunak-2026-archive.json">JSON Receipt</a>
+        <a href="/api/export/markdown" download="raunak-2026-archive.md">Markdown</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- NATIVE MODAL DIALOG FOR ARTIFACT RECEIPT INSPECTOR -->
+  <dialog id="receipt-dialog" class="receipt-dialog" closedby="any" aria-labelledby="receipt-dialog-title">
+    <div class="dialog-shell">
+      <header class="dialog-head">
+        <div>
+          <p id="receipt-dialog-meta" class="mono muted-note"></p>
+          <h1 id="receipt-dialog-title"></h1>
+        </div>
+        <form method="dialog">
+          <button type="submit" value="close" class="icon-btn" aria-label="Close receipt inspector" autofocus>✕</button>
+        </form>
+      </header>
+      <div id="receipt-dialog-body" class="dialog-body"></div>
+      <footer class="dialog-foot">
+        <div id="receipt-dialog-links" class="dialog-links"></div>
+        <form method="dialog">
+          <button type="submit" value="done" class="btn btn-secondary">Close</button>
+        </form>
+      </footer>
+    </div>
+  </dialog>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2182 @@
+{
+  "schemaVersion": "1.0.0",
+  "snapshotDate": "2026-12-31T22:20:00Z",
+  "author": {
+    "name": "Raunak Kumar",
+    "handle": "codebyraunak",
+    "role": "2nd-Year CSE Student at NIE Mysore \u00b7 Google Student Ambassador 2026",
+    "location": "Mysuru, India",
+    "githubUrl": "https://github.com/codebyraunak",
+    "bio": "From a 35-line Python dictionary chatbot in January to calibrated zero-silent-error AI verification and privacy-preserving clinical ETL in December."
+  },
+  "thesis": {
+    "headline": "From if/else to Zero Silent Errors",
+    "subtitle": "A verifiable personal archive of 2026 \u2014 179 public GitHub contributions, 11 curated builds, 3 honest exam-month gaps, and the thread that connected them: show the evidence, never fail silently.",
+    "unifyingRule": "Every number, commit, byte count, and link in this archive comes directly from my public 2026 GitHub history captured on December 31, 2026."
+  },
+  "metrics": {
+    "totalContributions": 179,
+    "totalCommits": 152,
+    "repositoriesCreated": 25,
+    "pullRequests": 2,
+    "activeDays": 39,
+    "maxStreakDays": 4,
+    "busiestDay": {
+      "date": "2026-10-12",
+      "count": 36
+    },
+    "quietMonths": [
+      "February",
+      "March",
+      "July"
+    ],
+    "codebaseGrowthFactor": 280,
+    "startBytes": 1139,
+    "endBytes": 319316,
+    "publicReposCount": 27
+  },
+  "thenVsNow": {
+    "then": {
+      "date": "2026-01-03",
+      "repo": "codebyraunak/python-chatbot",
+      "file": "chat bot.py",
+      "bytes": 1139,
+      "badge": "Day 3 of 2026",
+      "caption": "35 lines, one file, hardcoded dictionary lookup, honest fallback string.",
+      "code": "responses = {\n    \"hello\": \"Hii, welcome. how can i help you?\",\n    \"motivate me\": \"if u r going through hell keep going\",\n}\n\ndef getResponseofBot(userQuestion):\n    userQuestion = userQuestion.lower()\n    for eachKey in responses:\n        if eachKey in userQuestion:\n            return responses[eachKey]\n    return \"I am not able to tell right now because i'm still in learning phase\""
+    },
+    "now": {
+      "date": "2026-12-28",
+      "repo": "codebyraunak/satyapatra",
+      "file": "satyapatra/schemas.py",
+      "bytes": 319316,
+      "badge": "Day 362 of 2026",
+      "caption": "319 KB multi-layer verification & conformal abstention engine for BharatGen Patram 1.5.",
+      "code": "class Decision(str, Enum):\n    \"\"\"Three-state routing for Zero-Silent-Error pipelines.\"\"\"\n    AUTO_ACCEPT = \"AUTO_ACCEPT\"\n    ABSTAIN_UNANSWERABLE = \"ABSTAIN_UNANSWERABLE\"\n    ESCALATE_REVIEW = \"ESCALATE_REVIEW\"\n\nclass VisualEvidenceStatus(str, Enum):\n    \"\"\"Distinguishes direct visual proof from arithmetic inference.\"\"\"\n    DIRECT_VISIBLE = \"DIRECT_VISIBLE\"\n    PARTIAL_VISIBLE = \"PARTIAL_VISIBLE\"\n    UNREADABLE = \"UNREADABLE\"\n    INFERRED_FROM_OTHER_FIELDS = \"INFERRED_FROM_OTHER_FIELDS\"\n    ARITHMETIC_ONLY_UNVERIFIED = \"ARITHMETIC_ONLY_UNVERIFIED\""
+    }
+  },
+  "eras": [
+    {
+      "id": "foundations",
+      "label": "Era I \u00b7 Foundations (Jan\u2013Apr)",
+      "months": "Jan \u2013 Apr 2026",
+      "peakBytes": 4490,
+      "theme": "Curiosity over perfection",
+      "summary": "Started with a 1.1 KB rule-based Python chatbot, survived two quiet college months, and broke the dry spell with an OpenCV Naruto Shadow Clone experiment."
+    },
+    {
+      "id": "first-ships",
+      "label": "Era II \u00b7 First Web Ships (May\u2013Jun)",
+      "months": "May \u2013 Jun 2026",
+      "peakBytes": 98375,
+      "theme": "Shipping under live pressure",
+      "summary": "Shipped Codethon live on Vercel with React 19 + Firebase for a real competition, then learned TypeScript & GitHub Actions the hard way during Challenge-3."
+    },
+    {
+      "id": "fullstack-ai",
+      "label": "Era III \u00b7 Full-Stack & Bounded AI (Aug\u2013Nov)",
+      "months": "Aug \u2013 Nov 2026",
+      "peakBytes": 337322,
+      "theme": "Architecture, Git muscle & evidence",
+      "summary": "Built Nirikshak (FastAPI security auditor + 1st PR merge), logged 36 contributions on Oct 12 mastering Git/CI, shipped ReLoop with bounded Gemini orchestration, and Dockerized CampusFix with Postgres 16."
+    },
+    {
+      "id": "zero-silent-errors",
+      "label": "Era IV \u00b7 Zero Silent Errors (Dec)",
+      "months": "Dec 2026",
+      "peakBytes": 362841,
+      "theme": "Verification, abstention & privacy proofs",
+      "summary": "Closed the year with two back-to-back systems builds in 72 hours: SatyaPatra (calibrated Patram 1.5 verification) and Mini Clinical Data Platform (quarantine-first clinical ETL & fail-closed firewall)."
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2026-01",
+      "label": "Jan",
+      "count": 3,
+      "note": "First Python chatbot pushed \u2014 35 lines of loops, dicts, and an honest fallback string."
+    },
+    {
+      "month": "2026-02",
+      "label": "Feb",
+      "count": 0,
+      "note": "Zero public commits \u2014 NIE Mysore semester classes and coursework."
+    },
+    {
+      "month": "2026-03",
+      "label": "Mar",
+      "count": 0,
+      "note": "Zero public commits \u2014 exams and core CS foundations."
+    },
+    {
+      "month": "2026-04",
+      "label": "Apr",
+      "count": 7,
+      "note": "Returned with CSS drills and Shadow Clone Jutsu (real-time OpenCV segmentation)."
+    },
+    {
+      "month": "2026-05",
+      "label": "May",
+      "count": 22,
+      "note": "Shipped Codethon live \u2014 React 19 + Firebase multi-round competition platform."
+    },
+    {
+      "month": "2026-06",
+      "label": "Jun",
+      "count": 1,
+      "note": "EcoAware AI (Challenge-3): first TypeScript hackathon build + honest CI triage."
+    },
+    {
+      "month": "2026-07",
+      "label": "Jul",
+      "count": 0,
+      "note": "Zero public commits \u2014 semester transition and recharge."
+    },
+    {
+      "month": "2026-08",
+      "label": "Aug",
+      "count": 5,
+      "note": "Started CDD labs and ramped into backend engineering."
+    },
+    {
+      "month": "2026-09",
+      "label": "Sep",
+      "count": 38,
+      "note": "Breakout month (38): Nirikshak security compliance auditor + first PR merge + Bit-N-Build."
+    },
+    {
+      "month": "2026-10",
+      "label": "Oct",
+      "count": 72,
+      "note": "Peak velocity (72, 36 on Oct 12): Git collaboration mastery, GitHub Actions, and ReLoop / EcoRoute."
+    },
+    {
+      "month": "2026-11",
+      "label": "Nov",
+      "count": 8,
+      "note": "DAV Jupyter lab series + CampusFix Dockerized PostgreSQL/FastAPI/React full-stack ship."
+    },
+    {
+      "month": "2026-12",
+      "label": "Dec",
+      "count": 23,
+      "note": "Systems finale (23): SatyaPatra (Zero Silent Errors) + Mini Clinical Data Platform in 72 hours."
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-01-01",
+      "count": 0
+    },
+    {
+      "date": "2026-01-02",
+      "count": 0
+    },
+    {
+      "date": "2026-01-03",
+      "count": 3
+    },
+    {
+      "date": "2026-01-04",
+      "count": 0
+    },
+    {
+      "date": "2026-01-05",
+      "count": 0
+    },
+    {
+      "date": "2026-01-06",
+      "count": 0
+    },
+    {
+      "date": "2026-01-07",
+      "count": 0
+    },
+    {
+      "date": "2026-01-08",
+      "count": 0
+    },
+    {
+      "date": "2026-01-09",
+      "count": 0
+    },
+    {
+      "date": "2026-01-10",
+      "count": 0
+    },
+    {
+      "date": "2026-01-11",
+      "count": 0
+    },
+    {
+      "date": "2026-01-12",
+      "count": 0
+    },
+    {
+      "date": "2026-01-13",
+      "count": 0
+    },
+    {
+      "date": "2026-01-14",
+      "count": 0
+    },
+    {
+      "date": "2026-01-15",
+      "count": 0
+    },
+    {
+      "date": "2026-01-16",
+      "count": 0
+    },
+    {
+      "date": "2026-01-17",
+      "count": 0
+    },
+    {
+      "date": "2026-01-18",
+      "count": 0
+    },
+    {
+      "date": "2026-01-19",
+      "count": 0
+    },
+    {
+      "date": "2026-01-20",
+      "count": 0
+    },
+    {
+      "date": "2026-01-21",
+      "count": 0
+    },
+    {
+      "date": "2026-01-22",
+      "count": 0
+    },
+    {
+      "date": "2026-01-23",
+      "count": 0
+    },
+    {
+      "date": "2026-01-24",
+      "count": 0
+    },
+    {
+      "date": "2026-01-25",
+      "count": 0
+    },
+    {
+      "date": "2026-01-26",
+      "count": 0
+    },
+    {
+      "date": "2026-01-27",
+      "count": 0
+    },
+    {
+      "date": "2026-01-28",
+      "count": 0
+    },
+    {
+      "date": "2026-01-29",
+      "count": 0
+    },
+    {
+      "date": "2026-01-30",
+      "count": 0
+    },
+    {
+      "date": "2026-01-31",
+      "count": 0
+    },
+    {
+      "date": "2026-02-01",
+      "count": 0
+    },
+    {
+      "date": "2026-02-02",
+      "count": 0
+    },
+    {
+      "date": "2026-02-03",
+      "count": 0
+    },
+    {
+      "date": "2026-02-04",
+      "count": 0
+    },
+    {
+      "date": "2026-02-05",
+      "count": 0
+    },
+    {
+      "date": "2026-02-06",
+      "count": 0
+    },
+    {
+      "date": "2026-02-07",
+      "count": 0
+    },
+    {
+      "date": "2026-02-08",
+      "count": 0
+    },
+    {
+      "date": "2026-02-09",
+      "count": 0
+    },
+    {
+      "date": "2026-02-10",
+      "count": 0
+    },
+    {
+      "date": "2026-02-11",
+      "count": 0
+    },
+    {
+      "date": "2026-02-12",
+      "count": 0
+    },
+    {
+      "date": "2026-02-13",
+      "count": 0
+    },
+    {
+      "date": "2026-02-14",
+      "count": 0
+    },
+    {
+      "date": "2026-02-15",
+      "count": 0
+    },
+    {
+      "date": "2026-02-16",
+      "count": 0
+    },
+    {
+      "date": "2026-02-17",
+      "count": 0
+    },
+    {
+      "date": "2026-02-18",
+      "count": 0
+    },
+    {
+      "date": "2026-02-19",
+      "count": 0
+    },
+    {
+      "date": "2026-02-20",
+      "count": 0
+    },
+    {
+      "date": "2026-02-21",
+      "count": 0
+    },
+    {
+      "date": "2026-02-22",
+      "count": 0
+    },
+    {
+      "date": "2026-02-23",
+      "count": 0
+    },
+    {
+      "date": "2026-02-24",
+      "count": 0
+    },
+    {
+      "date": "2026-02-25",
+      "count": 0
+    },
+    {
+      "date": "2026-02-26",
+      "count": 0
+    },
+    {
+      "date": "2026-02-27",
+      "count": 0
+    },
+    {
+      "date": "2026-02-28",
+      "count": 0
+    },
+    {
+      "date": "2026-03-01",
+      "count": 0
+    },
+    {
+      "date": "2026-03-02",
+      "count": 0
+    },
+    {
+      "date": "2026-03-03",
+      "count": 0
+    },
+    {
+      "date": "2026-03-04",
+      "count": 0
+    },
+    {
+      "date": "2026-03-05",
+      "count": 0
+    },
+    {
+      "date": "2026-03-06",
+      "count": 0
+    },
+    {
+      "date": "2026-03-07",
+      "count": 0
+    },
+    {
+      "date": "2026-03-08",
+      "count": 0
+    },
+    {
+      "date": "2026-03-09",
+      "count": 0
+    },
+    {
+      "date": "2026-03-10",
+      "count": 0
+    },
+    {
+      "date": "2026-03-11",
+      "count": 0
+    },
+    {
+      "date": "2026-03-12",
+      "count": 0
+    },
+    {
+      "date": "2026-03-13",
+      "count": 0
+    },
+    {
+      "date": "2026-03-14",
+      "count": 0
+    },
+    {
+      "date": "2026-03-15",
+      "count": 0
+    },
+    {
+      "date": "2026-03-16",
+      "count": 0
+    },
+    {
+      "date": "2026-03-17",
+      "count": 0
+    },
+    {
+      "date": "2026-03-18",
+      "count": 0
+    },
+    {
+      "date": "2026-03-19",
+      "count": 0
+    },
+    {
+      "date": "2026-03-20",
+      "count": 0
+    },
+    {
+      "date": "2026-03-21",
+      "count": 0
+    },
+    {
+      "date": "2026-03-22",
+      "count": 0
+    },
+    {
+      "date": "2026-03-23",
+      "count": 0
+    },
+    {
+      "date": "2026-03-24",
+      "count": 0
+    },
+    {
+      "date": "2026-03-25",
+      "count": 0
+    },
+    {
+      "date": "2026-03-26",
+      "count": 0
+    },
+    {
+      "date": "2026-03-27",
+      "count": 0
+    },
+    {
+      "date": "2026-03-28",
+      "count": 0
+    },
+    {
+      "date": "2026-03-29",
+      "count": 0
+    },
+    {
+      "date": "2026-03-30",
+      "count": 0
+    },
+    {
+      "date": "2026-03-31",
+      "count": 0
+    },
+    {
+      "date": "2026-04-01",
+      "count": 0
+    },
+    {
+      "date": "2026-04-02",
+      "count": 0
+    },
+    {
+      "date": "2026-04-03",
+      "count": 0
+    },
+    {
+      "date": "2026-04-04",
+      "count": 0
+    },
+    {
+      "date": "2026-04-05",
+      "count": 0
+    },
+    {
+      "date": "2026-04-06",
+      "count": 0
+    },
+    {
+      "date": "2026-04-07",
+      "count": 0
+    },
+    {
+      "date": "2026-04-08",
+      "count": 0
+    },
+    {
+      "date": "2026-04-09",
+      "count": 0
+    },
+    {
+      "date": "2026-04-10",
+      "count": 0
+    },
+    {
+      "date": "2026-04-11",
+      "count": 0
+    },
+    {
+      "date": "2026-04-12",
+      "count": 4
+    },
+    {
+      "date": "2026-04-13",
+      "count": 0
+    },
+    {
+      "date": "2026-04-14",
+      "count": 0
+    },
+    {
+      "date": "2026-04-15",
+      "count": 0
+    },
+    {
+      "date": "2026-04-16",
+      "count": 0
+    },
+    {
+      "date": "2026-04-17",
+      "count": 0
+    },
+    {
+      "date": "2026-04-18",
+      "count": 0
+    },
+    {
+      "date": "2026-04-19",
+      "count": 0
+    },
+    {
+      "date": "2026-04-20",
+      "count": 3
+    },
+    {
+      "date": "2026-04-21",
+      "count": 0
+    },
+    {
+      "date": "2026-04-22",
+      "count": 0
+    },
+    {
+      "date": "2026-04-23",
+      "count": 0
+    },
+    {
+      "date": "2026-04-24",
+      "count": 0
+    },
+    {
+      "date": "2026-04-25",
+      "count": 0
+    },
+    {
+      "date": "2026-04-26",
+      "count": 0
+    },
+    {
+      "date": "2026-04-27",
+      "count": 0
+    },
+    {
+      "date": "2026-04-28",
+      "count": 0
+    },
+    {
+      "date": "2026-04-29",
+      "count": 0
+    },
+    {
+      "date": "2026-04-30",
+      "count": 0
+    },
+    {
+      "date": "2026-05-01",
+      "count": 0
+    },
+    {
+      "date": "2026-05-02",
+      "count": 0
+    },
+    {
+      "date": "2026-05-03",
+      "count": 0
+    },
+    {
+      "date": "2026-05-04",
+      "count": 0
+    },
+    {
+      "date": "2026-05-05",
+      "count": 0
+    },
+    {
+      "date": "2026-05-06",
+      "count": 0
+    },
+    {
+      "date": "2026-05-07",
+      "count": 0
+    },
+    {
+      "date": "2026-05-08",
+      "count": 0
+    },
+    {
+      "date": "2026-05-09",
+      "count": 8
+    },
+    {
+      "date": "2026-05-10",
+      "count": 1
+    },
+    {
+      "date": "2026-05-11",
+      "count": 1
+    },
+    {
+      "date": "2026-05-12",
+      "count": 0
+    },
+    {
+      "date": "2026-05-13",
+      "count": 0
+    },
+    {
+      "date": "2026-05-14",
+      "count": 0
+    },
+    {
+      "date": "2026-05-15",
+      "count": 0
+    },
+    {
+      "date": "2026-05-16",
+      "count": 0
+    },
+    {
+      "date": "2026-05-17",
+      "count": 1
+    },
+    {
+      "date": "2026-05-18",
+      "count": 4
+    },
+    {
+      "date": "2026-05-19",
+      "count": 7
+    },
+    {
+      "date": "2026-05-20",
+      "count": 0
+    },
+    {
+      "date": "2026-05-21",
+      "count": 0
+    },
+    {
+      "date": "2026-05-22",
+      "count": 0
+    },
+    {
+      "date": "2026-05-23",
+      "count": 0
+    },
+    {
+      "date": "2026-05-24",
+      "count": 0
+    },
+    {
+      "date": "2026-05-25",
+      "count": 0
+    },
+    {
+      "date": "2026-05-26",
+      "count": 0
+    },
+    {
+      "date": "2026-05-27",
+      "count": 0
+    },
+    {
+      "date": "2026-05-28",
+      "count": 0
+    },
+    {
+      "date": "2026-05-29",
+      "count": 0
+    },
+    {
+      "date": "2026-05-30",
+      "count": 0
+    },
+    {
+      "date": "2026-05-31",
+      "count": 0
+    },
+    {
+      "date": "2026-06-01",
+      "count": 0
+    },
+    {
+      "date": "2026-06-02",
+      "count": 0
+    },
+    {
+      "date": "2026-06-03",
+      "count": 0
+    },
+    {
+      "date": "2026-06-04",
+      "count": 0
+    },
+    {
+      "date": "2026-06-05",
+      "count": 0
+    },
+    {
+      "date": "2026-06-06",
+      "count": 0
+    },
+    {
+      "date": "2026-06-07",
+      "count": 0
+    },
+    {
+      "date": "2026-06-08",
+      "count": 0
+    },
+    {
+      "date": "2026-06-09",
+      "count": 0
+    },
+    {
+      "date": "2026-06-10",
+      "count": 0
+    },
+    {
+      "date": "2026-06-11",
+      "count": 0
+    },
+    {
+      "date": "2026-06-12",
+      "count": 0
+    },
+    {
+      "date": "2026-06-13",
+      "count": 0
+    },
+    {
+      "date": "2026-06-14",
+      "count": 0
+    },
+    {
+      "date": "2026-06-15",
+      "count": 0
+    },
+    {
+      "date": "2026-06-16",
+      "count": 0
+    },
+    {
+      "date": "2026-06-17",
+      "count": 0
+    },
+    {
+      "date": "2026-06-18",
+      "count": 0
+    },
+    {
+      "date": "2026-06-19",
+      "count": 0
+    },
+    {
+      "date": "2026-06-20",
+      "count": 1
+    },
+    {
+      "date": "2026-06-21",
+      "count": 0
+    },
+    {
+      "date": "2026-06-22",
+      "count": 0
+    },
+    {
+      "date": "2026-06-23",
+      "count": 0
+    },
+    {
+      "date": "2026-06-24",
+      "count": 0
+    },
+    {
+      "date": "2026-06-25",
+      "count": 0
+    },
+    {
+      "date": "2026-06-26",
+      "count": 0
+    },
+    {
+      "date": "2026-06-27",
+      "count": 0
+    },
+    {
+      "date": "2026-06-28",
+      "count": 0
+    },
+    {
+      "date": "2026-06-29",
+      "count": 0
+    },
+    {
+      "date": "2026-06-30",
+      "count": 0
+    },
+    {
+      "date": "2026-07-01",
+      "count": 0
+    },
+    {
+      "date": "2026-07-02",
+      "count": 0
+    },
+    {
+      "date": "2026-07-03",
+      "count": 0
+    },
+    {
+      "date": "2026-07-04",
+      "count": 0
+    },
+    {
+      "date": "2026-07-05",
+      "count": 0
+    },
+    {
+      "date": "2026-07-06",
+      "count": 0
+    },
+    {
+      "date": "2026-07-07",
+      "count": 0
+    },
+    {
+      "date": "2026-07-08",
+      "count": 0
+    },
+    {
+      "date": "2026-07-09",
+      "count": 0
+    },
+    {
+      "date": "2026-07-10",
+      "count": 0
+    },
+    {
+      "date": "2026-07-11",
+      "count": 0
+    },
+    {
+      "date": "2026-07-12",
+      "count": 0
+    },
+    {
+      "date": "2026-07-13",
+      "count": 0
+    },
+    {
+      "date": "2026-07-14",
+      "count": 0
+    },
+    {
+      "date": "2026-07-15",
+      "count": 0
+    },
+    {
+      "date": "2026-07-16",
+      "count": 0
+    },
+    {
+      "date": "2026-07-17",
+      "count": 0
+    },
+    {
+      "date": "2026-07-18",
+      "count": 0
+    },
+    {
+      "date": "2026-07-19",
+      "count": 0
+    },
+    {
+      "date": "2026-07-20",
+      "count": 0
+    },
+    {
+      "date": "2026-07-21",
+      "count": 0
+    },
+    {
+      "date": "2026-07-22",
+      "count": 0
+    },
+    {
+      "date": "2026-07-23",
+      "count": 0
+    },
+    {
+      "date": "2026-07-24",
+      "count": 0
+    },
+    {
+      "date": "2026-07-25",
+      "count": 0
+    },
+    {
+      "date": "2026-07-26",
+      "count": 0
+    },
+    {
+      "date": "2026-07-27",
+      "count": 0
+    },
+    {
+      "date": "2026-07-28",
+      "count": 0
+    },
+    {
+      "date": "2026-07-29",
+      "count": 0
+    },
+    {
+      "date": "2026-07-30",
+      "count": 0
+    },
+    {
+      "date": "2026-07-31",
+      "count": 0
+    },
+    {
+      "date": "2026-08-01",
+      "count": 0
+    },
+    {
+      "date": "2026-08-02",
+      "count": 0
+    },
+    {
+      "date": "2026-08-03",
+      "count": 0
+    },
+    {
+      "date": "2026-08-04",
+      "count": 0
+    },
+    {
+      "date": "2026-08-05",
+      "count": 0
+    },
+    {
+      "date": "2026-08-06",
+      "count": 0
+    },
+    {
+      "date": "2026-08-07",
+      "count": 0
+    },
+    {
+      "date": "2026-08-08",
+      "count": 0
+    },
+    {
+      "date": "2026-08-09",
+      "count": 0
+    },
+    {
+      "date": "2026-08-10",
+      "count": 0
+    },
+    {
+      "date": "2026-08-11",
+      "count": 0
+    },
+    {
+      "date": "2026-08-12",
+      "count": 0
+    },
+    {
+      "date": "2026-08-13",
+      "count": 0
+    },
+    {
+      "date": "2026-08-14",
+      "count": 0
+    },
+    {
+      "date": "2026-08-15",
+      "count": 0
+    },
+    {
+      "date": "2026-08-16",
+      "count": 0
+    },
+    {
+      "date": "2026-08-17",
+      "count": 0
+    },
+    {
+      "date": "2026-08-18",
+      "count": 0
+    },
+    {
+      "date": "2026-08-19",
+      "count": 0
+    },
+    {
+      "date": "2026-08-20",
+      "count": 2
+    },
+    {
+      "date": "2026-08-21",
+      "count": 0
+    },
+    {
+      "date": "2026-08-22",
+      "count": 0
+    },
+    {
+      "date": "2026-08-23",
+      "count": 0
+    },
+    {
+      "date": "2026-08-24",
+      "count": 0
+    },
+    {
+      "date": "2026-08-25",
+      "count": 0
+    },
+    {
+      "date": "2026-08-26",
+      "count": 0
+    },
+    {
+      "date": "2026-08-27",
+      "count": 3
+    },
+    {
+      "date": "2026-08-28",
+      "count": 0
+    },
+    {
+      "date": "2026-08-29",
+      "count": 0
+    },
+    {
+      "date": "2026-08-30",
+      "count": 0
+    },
+    {
+      "date": "2026-08-31",
+      "count": 0
+    },
+    {
+      "date": "2026-09-01",
+      "count": 2
+    },
+    {
+      "date": "2026-09-02",
+      "count": 0
+    },
+    {
+      "date": "2026-09-03",
+      "count": 0
+    },
+    {
+      "date": "2026-09-04",
+      "count": 0
+    },
+    {
+      "date": "2026-09-05",
+      "count": 9
+    },
+    {
+      "date": "2026-09-06",
+      "count": 5
+    },
+    {
+      "date": "2026-09-07",
+      "count": 1
+    },
+    {
+      "date": "2026-09-08",
+      "count": 1
+    },
+    {
+      "date": "2026-09-09",
+      "count": 0
+    },
+    {
+      "date": "2026-09-10",
+      "count": 3
+    },
+    {
+      "date": "2026-09-11",
+      "count": 0
+    },
+    {
+      "date": "2026-09-12",
+      "count": 9
+    },
+    {
+      "date": "2026-09-13",
+      "count": 6
+    },
+    {
+      "date": "2026-09-14",
+      "count": 0
+    },
+    {
+      "date": "2026-09-15",
+      "count": 0
+    },
+    {
+      "date": "2026-09-16",
+      "count": 0
+    },
+    {
+      "date": "2026-09-17",
+      "count": 0
+    },
+    {
+      "date": "2026-09-18",
+      "count": 0
+    },
+    {
+      "date": "2026-09-19",
+      "count": 0
+    },
+    {
+      "date": "2026-09-20",
+      "count": 0
+    },
+    {
+      "date": "2026-09-21",
+      "count": 0
+    },
+    {
+      "date": "2026-09-22",
+      "count": 0
+    },
+    {
+      "date": "2026-09-23",
+      "count": 0
+    },
+    {
+      "date": "2026-09-24",
+      "count": 0
+    },
+    {
+      "date": "2026-09-25",
+      "count": 0
+    },
+    {
+      "date": "2026-09-26",
+      "count": 0
+    },
+    {
+      "date": "2026-09-27",
+      "count": 0
+    },
+    {
+      "date": "2026-09-28",
+      "count": 0
+    },
+    {
+      "date": "2026-09-29",
+      "count": 2
+    },
+    {
+      "date": "2026-09-30",
+      "count": 0
+    },
+    {
+      "date": "2026-10-01",
+      "count": 0
+    },
+    {
+      "date": "2026-10-02",
+      "count": 0
+    },
+    {
+      "date": "2026-10-03",
+      "count": 2
+    },
+    {
+      "date": "2026-10-04",
+      "count": 0
+    },
+    {
+      "date": "2026-10-05",
+      "count": 2
+    },
+    {
+      "date": "2026-10-06",
+      "count": 0
+    },
+    {
+      "date": "2026-10-07",
+      "count": 0
+    },
+    {
+      "date": "2026-10-08",
+      "count": 0
+    },
+    {
+      "date": "2026-10-09",
+      "count": 0
+    },
+    {
+      "date": "2026-10-10",
+      "count": 0
+    },
+    {
+      "date": "2026-10-11",
+      "count": 0
+    },
+    {
+      "date": "2026-10-12",
+      "count": 36
+    },
+    {
+      "date": "2026-10-13",
+      "count": 2
+    },
+    {
+      "date": "2026-10-14",
+      "count": 5
+    },
+    {
+      "date": "2026-10-15",
+      "count": 0
+    },
+    {
+      "date": "2026-10-16",
+      "count": 0
+    },
+    {
+      "date": "2026-10-17",
+      "count": 0
+    },
+    {
+      "date": "2026-10-18",
+      "count": 0
+    },
+    {
+      "date": "2026-10-19",
+      "count": 0
+    },
+    {
+      "date": "2026-10-20",
+      "count": 4
+    },
+    {
+      "date": "2026-10-21",
+      "count": 7
+    },
+    {
+      "date": "2026-10-22",
+      "count": 0
+    },
+    {
+      "date": "2026-10-23",
+      "count": 14
+    },
+    {
+      "date": "2026-10-24",
+      "count": 0
+    },
+    {
+      "date": "2026-10-25",
+      "count": 0
+    },
+    {
+      "date": "2026-10-26",
+      "count": 0
+    },
+    {
+      "date": "2026-10-27",
+      "count": 0
+    },
+    {
+      "date": "2026-10-28",
+      "count": 0
+    },
+    {
+      "date": "2026-10-29",
+      "count": 0
+    },
+    {
+      "date": "2026-10-30",
+      "count": 0
+    },
+    {
+      "date": "2026-10-31",
+      "count": 0
+    },
+    {
+      "date": "2026-11-01",
+      "count": 0
+    },
+    {
+      "date": "2026-11-02",
+      "count": 0
+    },
+    {
+      "date": "2026-11-03",
+      "count": 0
+    },
+    {
+      "date": "2026-11-04",
+      "count": 2
+    },
+    {
+      "date": "2026-11-05",
+      "count": 1
+    },
+    {
+      "date": "2026-11-06",
+      "count": 0
+    },
+    {
+      "date": "2026-11-07",
+      "count": 0
+    },
+    {
+      "date": "2026-11-08",
+      "count": 0
+    },
+    {
+      "date": "2026-11-09",
+      "count": 0
+    },
+    {
+      "date": "2026-11-10",
+      "count": 2
+    },
+    {
+      "date": "2026-11-11",
+      "count": 0
+    },
+    {
+      "date": "2026-11-12",
+      "count": 0
+    },
+    {
+      "date": "2026-11-13",
+      "count": 0
+    },
+    {
+      "date": "2026-11-14",
+      "count": 0
+    },
+    {
+      "date": "2026-11-15",
+      "count": 0
+    },
+    {
+      "date": "2026-11-16",
+      "count": 0
+    },
+    {
+      "date": "2026-11-17",
+      "count": 1
+    },
+    {
+      "date": "2026-11-18",
+      "count": 1
+    },
+    {
+      "date": "2026-11-19",
+      "count": 0
+    },
+    {
+      "date": "2026-11-20",
+      "count": 1
+    },
+    {
+      "date": "2026-11-21",
+      "count": 0
+    },
+    {
+      "date": "2026-11-22",
+      "count": 0
+    },
+    {
+      "date": "2026-11-23",
+      "count": 0
+    },
+    {
+      "date": "2026-11-24",
+      "count": 0
+    },
+    {
+      "date": "2026-11-25",
+      "count": 0
+    },
+    {
+      "date": "2026-11-26",
+      "count": 0
+    },
+    {
+      "date": "2026-11-27",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0
+    },
+    {
+      "date": "2026-11-30",
+      "count": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0
+    },
+    {
+      "date": "2026-12-03",
+      "count": 0
+    },
+    {
+      "date": "2026-12-04",
+      "count": 0
+    },
+    {
+      "date": "2026-12-05",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0
+    },
+    {
+      "date": "2026-12-09",
+      "count": 0
+    },
+    {
+      "date": "2026-12-10",
+      "count": 0
+    },
+    {
+      "date": "2026-12-11",
+      "count": 0
+    },
+    {
+      "date": "2026-12-12",
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "count": 0
+    },
+    {
+      "date": "2026-12-17",
+      "count": 0
+    },
+    {
+      "date": "2026-12-18",
+      "count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "count": 0
+    },
+    {
+      "date": "2026-12-22",
+      "count": 1
+    },
+    {
+      "date": "2026-12-23",
+      "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "count": 0
+    },
+    {
+      "date": "2026-12-25",
+      "count": 0
+    },
+    {
+      "date": "2026-12-26",
+      "count": 9
+    },
+    {
+      "date": "2026-12-27",
+      "count": 9
+    },
+    {
+      "date": "2026-12-28",
+      "count": 4
+    },
+    {
+      "date": "2026-12-29",
+      "count": 0
+    },
+    {
+      "date": "2026-12-30",
+      "count": 0
+    },
+    {
+      "date": "2026-12-31",
+      "count": 0
+    }
+  ],
+  "languages": [
+    {
+      "name": "Python",
+      "bytes": 1229896
+    },
+    {
+      "name": "Jupyter Notebook",
+      "bytes": 1071656
+    },
+    {
+      "name": "HTML",
+      "bytes": 253943
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 156171
+    },
+    {
+      "name": "CSS",
+      "bytes": 59703
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 11316
+    },
+    {
+      "name": "Jinja",
+      "bytes": 8336
+    },
+    {
+      "name": "Dockerfile",
+      "bytes": 550
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "art-01-python-chatbot",
+      "date": "2026-01-03",
+      "month": "2026-01",
+      "era": "foundations",
+      "eraLabel": "Era I \u00b7 Foundations",
+      "title": "Python Chatbot",
+      "repo": "codebyraunak/python-chatbot",
+      "repoUrl": "https://github.com/codebyraunak/python-chatbot",
+      "liveUrl": null,
+      "category": "ai",
+      "status": "First 2026 Commit",
+      "primaryLanguage": "Python",
+      "bytes": 1139,
+      "commits": 3,
+      "stack": [
+        "Python",
+        "datetime",
+        "Dictionaries",
+        "CLI"
+      ],
+      "summary": "A 35-line rule-based Python console chatbot that greets users by hour of day and replies from a keyword dictionary.",
+      "story": "My year started with a single file named 'chat bot.py' (yes, with a space in the filename) and a description promising 'i'm gonna improve this in future.' Its fallback line was: \"I am not able to tell right now because i'm still in learning phase.\" Looking back on December 31, that accidental honesty became the exact design principle behind my December AI verification engine.",
+      "lesson": "Starting small and committing publicly creates the baseline you need to measure how far you actually traveled.",
+      "evidenceCommits": [
+        {
+          "date": "2026-01-03",
+          "msg": "Initial commit: Python chatbot"
+        },
+        {
+          "date": "2026-01-03",
+          "msg": "Update README.md"
+        }
+      ],
+      "languages": {
+        "Python": 1139
+      }
+    },
+    {
+      "id": "art-02-shadow-clone",
+      "date": "2026-04-20",
+      "month": "2026-04",
+      "era": "foundations",
+      "eraLabel": "Era I \u00b7 Foundations",
+      "title": "Shadow Clone Jutsu",
+      "repo": "codebyraunak/Shadow-clone-jutsu",
+      "repoUrl": "https://github.com/codebyraunak/Shadow-clone-jutsu",
+      "liveUrl": null,
+      "category": "ai",
+      "status": "Creative CV Build",
+      "primaryLanguage": "Python",
+      "bytes": 4490,
+      "commits": 3,
+      "stack": [
+        "Python",
+        "OpenCV",
+        "NumPy",
+        "Segmentation",
+        "Audio"
+      ],
+      "summary": "Real-time computer vision project inspired by Naruto that detects, segments, and multiplies the subject into live clones with sound effects.",
+      "story": "After two zero-commit months buried in 2nd-year classes, I needed a project built purely for joy. Combining OpenCV segmentation with an anime sound cue (`shadow-clone-jutsu.mp3`) broke the perfectionism freeze and pulled me from terminal scripts into real-time visual AI.",
+      "lesson": "Playful experiments break creative paralysis faster than forcing yourself to build another resume CRUD app.",
+      "evidenceCommits": [
+        {
+          "date": "2026-04-20",
+          "msg": "adding my project"
+        },
+        {
+          "date": "2026-04-20",
+          "msg": "Added readme"
+        }
+      ],
+      "languages": {
+        "Python": 4490
+      }
+    },
+    {
+      "id": "art-03-codethon",
+      "date": "2026-05-18",
+      "month": "2026-05",
+      "era": "first-ships",
+      "eraLabel": "Era II \u00b7 First Web Ships",
+      "title": "Codethon 2026 Platform",
+      "repo": "codebyraunak/Codethon",
+      "repoUrl": "https://github.com/codebyraunak/Codethon",
+      "liveUrl": "https://codethon2026.vercel.app",
+      "category": "fullstack",
+      "status": "Shipped Live",
+      "primaryLanguage": "JavaScript",
+      "bytes": 98375,
+      "commits": 11,
+      "stack": [
+        "React 19",
+        "Vite",
+        "Firebase",
+        "CSS"
+      ],
+      "summary": "Live multi-round coding event platform with MCQ rounds, unique per-team Round 2 Treasure Hunt riddles, member login locks, and an admin leaderboard.",
+      "story": "My first jump from 4 KB Python scripts to a 98 KB live React + Firebase production web app used under live competition pressure. Commits on May 18 tell the real story: locking member sessions, fixing syntax bugs live, and surfacing each team's Round 2 riddle immediately upon submission.",
+      "lesson": "Real users during a live event expose state and session edge cases in five minutes that local testing hides for weeks.",
+      "evidenceCommits": [
+        {
+          "date": "2026-05-18",
+          "msg": "Add member login lock, persistent sessions, and admin leaderboard individual scores"
+        },
+        {
+          "date": "2026-05-18",
+          "msg": "Add Round 2 Treasure Hunt with random unique riddle per team"
+        },
+        {
+          "date": "2026-05-18",
+          "msg": "Show Treasure Hunt riddle immediately on MCQ Submitted screen"
+        }
+      ],
+      "languages": {
+        "JavaScript": 72963,
+        "CSS": 25036,
+        "HTML": 376
+      }
+    },
+    {
+      "id": "art-04-ecoaware",
+      "date": "2026-06-20",
+      "month": "2026-06",
+      "era": "first-ships",
+      "eraLabel": "Era II \u00b7 First Web Ships",
+      "title": "EcoAware AI (Challenge-3)",
+      "repo": "codebyraunak/Challenge-3",
+      "repoUrl": "https://github.com/codebyraunak/Challenge-3",
+      "liveUrl": null,
+      "category": "hackathon",
+      "status": "Honest Receipt",
+      "primaryLanguage": "TypeScript",
+      "bytes": 17620,
+      "commits": 7,
+      "stack": [
+        "TypeScript",
+        "React",
+        "Vite",
+        "GitHub Actions"
+      ],
+      "summary": "Interactive Carbon Footprint Awareness Platform and daily CO2 estimator with a sustainability chat assistant \u2014 my first TypeScript + CI deploy.",
+      "story": "I kept this in the archive specifically for the unglamorous commits. Under a hackathon clock, I wired up GitHub Actions for Pages, hit a TypeScript wall, and pushed `fix: bypass tsc check to guarantee build`. That single commit taught me why type discipline and CI checks need to stay green from hour one, not minute fifty-nine.",
+      "lesson": "Keep the ugly commits in your public history \u2014 `bypass tsc check` is an honest checkpoint on the road to disciplined engineering.",
+      "evidenceCommits": [
+        {
+          "date": "2026-06-20",
+          "msg": "ci: set up automated GitHub Pages action"
+        },
+        {
+          "date": "2026-06-20",
+          "msg": "fix: bypass tsc check to guarantee build"
+        },
+        {
+          "date": "2026-06-20",
+          "msg": "feat: complete 100/100 score optimizations"
+        }
+      ],
+      "languages": {
+        "TypeScript": 11316,
+        "CSS": 5350,
+        "JavaScript": 591,
+        "HTML": 363
+      }
+    },
+    {
+      "id": "art-05-nirikshak",
+      "date": "2026-09-06",
+      "month": "2026-09",
+      "era": "fullstack-ai",
+      "eraLabel": "Era III \u00b7 Full-Stack & Bounded AI",
+      "title": "Nirikshak & Nirikshak 2.0",
+      "repo": "codebyraunak/Nirikshak",
+      "repoUrl": "https://github.com/codebyraunak/Nirikshak",
+      "liveUrl": null,
+      "category": "fullstack",
+      "status": "First PR Merge",
+      "primaryLanguage": "Python",
+      "bytes": 263436,
+      "commits": 6,
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Jinja2",
+        "Security Auditing",
+        "Dark UI"
+      ],
+      "summary": "Network Security Compliance Auditor pairing a FastAPI backend audit & remediation engine with a high-density security operations interface.",
+      "story": "September was the inflection point where my codebase jumped to 263 KB and I shipped my first clean feature-branch pull request (`Merge pull request #1 from codebyraunak/feature/backend-integration`). Nirikshak marked my transition from solo single-file scripts to structured FastAPI + frontend systems.",
+      "lesson": "Designing an explicit API contract between backend engine and UI unlocks clean feature branching and rapid iteration.",
+      "evidenceCommits": [
+        {
+          "date": "2026-09-06",
+          "msg": "Integrate FastAPI security auditor backend"
+        },
+        {
+          "date": "2026-09-06",
+          "msg": "Complete Nirikshak audit and remediation prototype"
+        },
+        {
+          "date": "2026-09-06",
+          "msg": "Merge pull request #1 from codebyraunak/feature/backend-integration"
+        }
+      ],
+      "languages": {
+        "Python": 160018,
+        "HTML": 99250,
+        "Jinja": 4168
+      }
+    },
+    {
+      "id": "art-06-health-awareness",
+      "date": "2026-09-29",
+      "month": "2026-09",
+      "era": "fullstack-ai",
+      "eraLabel": "Era III \u00b7 Full-Stack & Bounded AI",
+      "title": "Health Awareness & Eco-Tourism",
+      "repo": "codebyraunak/Health-awareness-website",
+      "repoUrl": "https://github.com/codebyraunak/Health-awareness-website",
+      "liveUrl": null,
+      "category": "coursework",
+      "status": "Web Fundamentals",
+      "primaryLanguage": "HTML",
+      "bytes": 7749,
+      "commits": 2,
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "Vanilla JS"
+      ],
+      "summary": "Lightweight public-interest web projects built alongside Karnataka eco-tourism collaboration (`ECO_TOURISM-PROJECT`).",
+      "story": "Between big backend sprints, returning to pure HTML, CSS, and vanilla JavaScript sharpened my layout fundamentals without hiding behind frameworks.",
+      "lesson": "Zero-framework builds keep your HTML semantics and CSS fundamentals honest.",
+      "evidenceCommits": [
+        {
+          "date": "2026-09-29",
+          "msg": "first commit"
+        }
+      ],
+      "languages": {
+        "HTML": 7503,
+        "JavaScript": 246
+      }
+    },
+    {
+      "id": "art-07-cdd-git-sprint",
+      "date": "2026-10-12",
+      "month": "2026-10",
+      "era": "fullstack-ai",
+      "eraLabel": "Era III \u00b7 Full-Stack & Bounded AI",
+      "title": "Git, Branching & CI/CD Lab Sprint",
+      "repo": "codebyraunak/cdd-lab-programs",
+      "repoUrl": "https://github.com/codebyraunak/cdd-lab-programs",
+      "liveUrl": null,
+      "category": "coursework",
+      "status": "Peak Day \u00b7 36 Contribs",
+      "primaryLanguage": "Git / CI",
+      "bytes": 12400,
+      "commits": 38,
+      "stack": [
+        "Git",
+        "Branching",
+        "Merge Conflicts",
+        "GitHub Actions"
+      ],
+      "summary": "My busiest single day of 2026 (36 contributions on October 12): hands-on repository workflows, merge-conflict resolution, pull requests, and GitHub Actions automation.",
+      "story": "October 12 stands out as the tallest bar on my entire 2026 calendar. Across `cdd-lab-programs`, `Team_Collaboration_CDD`, and `github-actions`, I drilled the unglamorous workflow muscle memory\u2014rebasing, conflict resolution, and CI pipelines\u2014that powered every hackathon build that followed.",
+      "lesson": "Version-control fluency is a force multiplier: once Git stops feeling scary, shipping speed doubles.",
+      "evidenceCommits": [
+        {
+          "date": "2026-10-12",
+          "msg": "34 documented Git workflow commits in cdd-lab-programs"
+        },
+        {
+          "date": "2026-10-14",
+          "msg": "GitHub Actions workflow exercises in github-actions"
+        }
+      ],
+      "languages": {
+        "Shell / Docs": 12400
+      }
+    },
+    {
+      "id": "art-08-reloop",
+      "date": "2026-10-23",
+      "month": "2026-10",
+      "era": "fullstack-ai",
+      "eraLabel": "Era III \u00b7 Full-Stack & Bounded AI",
+      "title": "ReLoop / EcoRoute",
+      "repo": "codebyraunak/reloop",
+      "repoUrl": "https://github.com/codebyraunak/reloop",
+      "liveUrl": "https://reloop-chi-self.vercel.app",
+      "category": "ai",
+      "status": "Shipped Live",
+      "primaryLanguage": "Python",
+      "bytes": 337322,
+      "commits": 22,
+      "stack": [
+        "FastAPI",
+        "Gemini API",
+        "SQLite/Postgres",
+        "Vanilla HTML",
+        "Drift Verification"
+      ],
+      "summary": "Evidence-backed e-waste pickup planner using bounded Gemini tool orchestration, deterministic matching, explicit human approval gates, and live drift verification.",
+      "story": "ReLoop is where my engineering philosophy crystallized. Instead of letting an LLM make unchecked decisions, Gemini only sequences zero-argument backend tools and drafts a strictly validated two-sentence summary\u2014never deciding acceptance, fees, or bookings. Look at commit `Decouple Gemini availability from SQLite isolation`: if the model key is missing, the deterministic pipeline still executes cleanly.",
+      "lesson": "Keep deterministic business rules in code and bound the LLM to orchestration and evidence-grounded explanation.",
+      "evidenceCommits": [
+        {
+          "date": "2026-10-23",
+          "msg": "Add bounded Gemini pipeline orchestration"
+        },
+        {
+          "date": "2026-10-23",
+          "msg": "Decouple Gemini availability from SQLite isolation"
+        },
+        {
+          "date": "2026-10-23",
+          "msg": "Add drift verification and safe replanning"
+        },
+        {
+          "date": "2026-10-23",
+          "msg": "Fix approval snapshots and booking verification"
+        }
+      ],
+      "languages": {
+        "Python": 210092,
+        "HTML": 127230
+      }
+    },
+    {
+      "id": "art-09-campusfix",
+      "date": "2026-11-10",
+      "month": "2026-11",
+      "era": "fullstack-ai",
+      "eraLabel": "Era III \u00b7 Full-Stack & Bounded AI",
+      "title": "CampusFix & DAV Notebooks",
+      "repo": "codebyraunak/experiential-learning",
+      "repoUrl": "https://github.com/codebyraunak/experiential-learning",
+      "liveUrl": "https://campusfix-frontend-sigma.vercel.app",
+      "category": "fullstack",
+      "status": "Dockerized Live",
+      "primaryLanguage": "Python",
+      "bytes": 142891,
+      "commits": 4,
+      "stack": [
+        "FastAPI",
+        "PostgreSQL 16",
+        "SQLAlchemy",
+        "React 19",
+        "Docker Compose",
+        "Argon2",
+        "PyJWT",
+        "QR Codes"
+      ],
+      "summary": "Full-stack campus issue tracking platform built for NIE Mysore experiential learning with Docker Compose, Postgres 16, Argon2/JWT auth, QR routing, and 61 imported student records.",
+      "story": "In November I balanced six Data Analysis & Visualization labs (`Dav-lab-programs`) with my first real multi-container stack (`docker-compose.yml` orchestrating Postgres 16 with healthchecks, FastAPI + SQLAlchemy, and a React 19 + QR-code frontend). Importing 61 real student entries made deployment feel concrete.",
+      "lesson": "Docker Compose with explicit database healthchecks turns 'works on my laptop' into a reproducible system.",
+      "evidenceCommits": [
+        {
+          "date": "2026-11-05",
+          "msg": "Complete CampusFix backend core features and tests"
+        },
+        {
+          "date": "2026-11-05",
+          "msg": "Import 61 students and update backend"
+        },
+        {
+          "date": "2026-11-10",
+          "msg": "Prepare backend for production deployment"
+        }
+      ],
+      "languages": {
+        "Python": 86551,
+        "JavaScript": 40992,
+        "CSS": 14870,
+        "Dockerfile": 550,
+        "HTML": 478
+      }
+    },
+    {
+      "id": "art-10-satyapatra",
+      "date": "2026-12-28",
+      "month": "2026-12",
+      "era": "zero-silent-errors",
+      "eraLabel": "Era IV \u00b7 Zero Silent Errors",
+      "title": "SatyaPatra \u2014 Zero Silent Errors",
+      "repo": "codebyraunak/satyapatra",
+      "repoUrl": "https://github.com/codebyraunak/satyapatra",
+      "liveUrl": null,
+      "category": "ai",
+      "status": "Flagship \u00b7 Patram Hackathon",
+      "primaryLanguage": "Python",
+      "bytes": 329657,
+      "commits": 15,
+      "stack": [
+        "Python",
+        "BharatGen Patram 1.5",
+        "Conformal Calibration",
+        "Pydantic",
+        "GST Mod-36",
+        "OpenCV",
+        "pytest"
+      ],
+      "summary": "Empirical, evidence-aware verification and abstention engine wrapping BharatGen Patram 1.5-7B for Track 3 (Zero Silent Errors) of Patram Innovision Hackathon 2026.",
+      "story": "SatyaPatra is the culmination of my entire 2026 arc. It wraps Patram 1.5 in a 5-layer pipeline\u2014Image Quality Gate, token log-probs & entropy, Indian GST Mod-36 & prompt-injection invariants, 5-state visual grounding, selective crop re-read, and conformal calibration\u2014routing every extracted field into `AUTO_ACCEPT`, `ESCALATE_REVIEW`, or `ABSTAIN_UNANSWERABLE`. Math closure alone is never allowed to hide missing visual proof.",
+      "lesson": "A trustworthy AI system isn't one that always answers\u2014it's one that proves when it knows and refuses silently guessing when it doesn't.",
+      "evidenceCommits": [
+        {
+          "date": "2026-12-26",
+          "msg": "add invariant-verified fast path and crop-first selective re-read"
+        },
+        {
+          "date": "2026-12-26",
+          "msg": "normalize CORD IDR thousands separators and preserve ESCALATE_REVIEW on single-crop disagreement"
+        },
+        {
+          "date": "2026-12-27",
+          "msg": "fix NumPy 2.4+ trapezoid compat, exact M1 cross-OS replay parity, and tight words tolerance"
+        },
+        {
+          "date": "2026-12-28",
+          "msg": "feat: add evidence-aware selective verification and calibrated evaluation"
+        }
+      ],
+      "languages": {
+        "Python": 319316,
+        "Jupyter Notebook": 10341
+      }
+    },
+    {
+      "id": "art-11-clinical-platform",
+      "date": "2026-12-28",
+      "month": "2026-12",
+      "era": "zero-silent-errors",
+      "eraLabel": "Era IV \u00b7 Zero Silent Errors",
+      "title": "Mini Clinical Data Platform",
+      "repo": "codebyraunak/mini-clinical-data-platform",
+      "repoUrl": "https://github.com/codebyraunak/mini-clinical-data-platform",
+      "liveUrl": null,
+      "category": "hackathon",
+      "status": "Flagship \u00b7 Dumroo Hackathon",
+      "primaryLanguage": "Python",
+      "bytes": 362841,
+      "commits": 5,
+      "stack": [
+        "Python",
+        "DuckDB",
+        "FastAPI",
+        "De-identification",
+        "Privacy Firewall",
+        "JavaScript",
+        "pytest"
+      ],
+      "summary": "Quarantine-first clinical ETL, verified de-identification layer, fail-closed privacy firewall, and 5-view Clinical Research Console built for Dumroo Hackathon 2026 (PS3: Healthcare).",
+      "story": "Shipped in the exact same 72-hour December sprint as SatyaPatra. It ingests messy EHR CSVs with 128-bit deduplication, non-destructive date repair (`FLAGGED_KEPT`), verified PII/date-shift proofs, and a zone-map-sorted DuckDB store exposed strictly through an aggregate-only, small-cell-protected FastAPI firewall with zero hardcoded numbers.",
+      "lesson": "Data engineering and AI safety share the same backbone: quarantine bad rows explicitly, prove privacy invariants, and fail closed.",
+      "evidenceCommits": [
+        {
+          "date": "2026-12-27",
+          "msg": "Mini Clinical Data Platform: modular ETL, de-identification, and persisted global aggregate API"
+        },
+        {
+          "date": "2026-12-27",
+          "msg": "Harden clinical ETL, verified PII/date-shift audits, fail-closed firewall, 5-view Research Console, and docs"
+        },
+        {
+          "date": "2026-12-28",
+          "msg": "Harden privacy firewall, MD5 shift proof, ETL safety, and responsive UI"
+        }
+      ],
+      "languages": {
+        "Python": 288272,
+        "JavaScript": 41379,
+        "HTML": 18743,
+        "CSS": 14447
+      }
+    }
+  ],
+  "goals2027Preview": [
+    {
+      "title": "Flatten the Sprint Spikes Into Steady Rhythm",
+      "evidence": "2026 had 72 contributions in October and 0 in Feb, Mar, and Jul (39 active days, max 4-day streak).",
+      "target": "Ship small, verifiable progress at least 3 days a week\u2014even during NIE Mysore exam months\u2014instead of all-or-nothing hackathon bursts."
+    },
+    {
+      "title": "Turn Hackathon Flagships Into Maintained Open-Source Tools",
+      "evidence": "SatyaPatra, ReLoop, CampusFix, and Mini Clinical Data Platform are complete repos\u2014now they need real users, packaged releases, and external feedback.",
+      "target": "Polish and release SatyaPatra and Mini Clinical Data Platform with reproducible benchmarks, clean issue trackers, and zero bypassed CI checks."
+    },
+    {
+      "title": "Go Deeper on Reliable AI & Systems Engineering",
+      "evidence": "2026 revealed my genuine lane: bounded LLMs (ReLoop), calibrated abstention (SatyaPatra), and fail-closed data pipelines (Clinical ETL).",
+      "target": "Double down on verification, evaluation harnesses, distributed backends, and strong computer science fundamentals (DSA + OS + DBMS)."
+    },
+    {
+      "title": "Write & Contribute Beyond Solo Repos",
+      "evidence": "2026 recorded 152 commits across my own repos, 2 pull requests, and 0 PR reviews or technical articles.",
+      "target": "Publish 12 honest engineering write-ups on DEV in 2027, contribute merged PRs to open-source AI/Python repos, and mentor peers as a Google Student Ambassador."
+    }
+  ],
+  "timeCapsuleLetter": {
+    "unlockDate": "2027-12-31T18:29:59Z",
+    "salutation": "Dear Raunak of December 31, 2027,",
+    "body": [
+      "If you are opening this from your 3rd year at NIE Mysore, remember how small January 3, 2026 looked: a 35-line Python chatbot with a space in the filename and a fallback line admitting it was still in the learning phase.",
+      "By December 28, you had built an evidence-aware conformal verification engine for BharatGen Patram 1.5 and a fail-closed clinical data platform in the same weekend. You did not need permission or a massive team to start building real systems.",
+      "Check five receipts before you celebrate 2027: Did you keep shipping during exam months instead of disappearing for 60 days? Did you stop bypassing TypeScript checks under deadlines? Did at least one stranger file an issue or run your open-source code? Did you publish honest engineering posts\u2014even when the numbers were small? And did you keep the rule that defined the best parts of 2026: show the evidence, never fail silently?"
+    ],
+    "signoff": "\u2014 Raunak, Mysuru \u00b7 Dec 31, 2026"
+  },
+  "solanaAnchor": {
+    "cluster": "devnet",
+    "memoProgramId": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+    "signature": null,
+    "slot": null,
+    "anchoredAt": null
+  }
+}
